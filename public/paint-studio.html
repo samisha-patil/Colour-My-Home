@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ColorMyHome — paint, design and create a home you love.">
+  <title>Paint Studio | ColorMyHome</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">C</span><span>Color<span class="brand-accent">MyHome</span><small>Make room for colour</small></span></a>
+  <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav class="main-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="paint-studio.html">Paint Studio</a><a href="interior-design.html">Interior Design</a><a href="craft-studio.html">Craft Studio</a><a href="shop.html">Shop</a><a href="contact.html">Contact</a></nav>
+  <a class="header-cart" href="cart.html">Cart <span id="cart-count">0</span></a>
+</header>
+<main>
+
+<section class="page-hero"><span class="eyebrow">PAINT STUDIO</span><h1>Imagine it.<br><em>Then colour it.</em></h1><p>Upload a photo of your room, choose a colour and save your inspiration.</p></section>
+<section class="section two-column"><div class="form-card"><h2>Room colour visualizer</h2><label>Upload a room photo<input type="file" id="room-upload" accept="image/png,image/jpeg,image/webp"></label><div class="upload-preview" id="upload-preview"><canvas id="room-canvas" hidden aria-label="Uploaded room photo with manually painted colour overlay"></canvas><p id="canvas-placeholder">Your room photo preview will appear here.</p></div><label>Choose a paint colour<input type="color" id="paint-color" value="#d98268"></label><div class="palette"><button data-color="#d98268" style="--swatch:#d98268" aria-label="Terracotta"></button><button data-color="#a8b89a" style="--swatch:#a8b89a" aria-label="Sage"></button><button data-color="#e8c978" style="--swatch:#e8c978" aria-label="Mustard"></button><button data-color="#8fa9b7" style="--swatch:#8fa9b7" aria-label="Blue"></button><button data-color="#d9b7c5" style="--swatch:#d9b7c5" aria-label="Rose"></button></div><label for="brush-size">Brush size <output id="brush-size-label">36 px</output></label><input type="range" id="brush-size" min="8" max="120" value="36"><div class="button-row"><button class="btn btn-light" id="erase-mode" type="button" aria-pressed="false">Eraser</button><button class="btn btn-light" id="undo-paint" type="button">Undo</button><button class="btn btn-light" id="reset-paint" type="button">Reset</button></div><div class="button-row"><button class="btn btn-primary" id="save-paint" type="button">Save colour idea</button><button class="btn btn-light" id="download-preview" type="button" disabled>Download preview</button></div><p class="form-message" id="paint-message" aria-live="polite"></p></div><div class="paint-info"><div class="colour-preview" id="colour-preview"><span>YOUR SELECTED COLOUR</span><strong>#D98268</strong></div><h2>How to use the visualizer</h2><ul class="check-list"><li>Upload a well-lit room photo (PNG, JPEG or WebP, up to 8 MB).</li><li>Choose a colour and brush over the wall areas you want to preview.</li><li>Use Undo, Eraser or Reset to refine the preview.</li><li>Download your mock-up or save the colour palette to your account.</li></ul><p class="muted">This is a manual, browser-based colour mock-up. It does not automatically detect walls or use AI segmentation. Lighting, shadows and actual paint finishes may look different in person. Your photo is not uploaded to our server.</p></div></section>
+
+</main>
+<footer class="site-footer">
+  <div><a class="brand footer-brand" href="index.html"><span class="brand-mark">C</span><span>Color<span class="brand-accent">MyHome</span></span></a><p>Bring your ideas to life, one colour at a time.</p></div>
+  <div><h3>Explore</h3><a href="paint-studio.html">Paint Studio</a><a href="interior-design.html">Interior Design</a><a href="craft-studio.html">Craft Studio</a></div>
+  <div><h3>Help</h3><a href="shop.html">Shop</a><a href="contact.html">Contact</a><a href="my-orders.html">My Orders</a></div>
+  <p class="copyright">© 2026 ColorMyHome. Made with creativity.</p>
+</footer>
+<script src="js/main.js"></script>
+<script src="js/paint.js"></script>
+</body></html>
